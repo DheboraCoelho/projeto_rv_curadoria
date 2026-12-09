@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Curadoria Acessível – Protótipo de RV</title>
+<meta name="claude:search" content="Protótipo de audioguia acessível com realidade virtual. O visitante escolhe um elemento de uma obra de arte, ouve um sinal com áudio espacial e a narração em português ou inglês, e pode explorar a obra em 3D, em RV com celular em visor de papelão ou em headset WebXR. Parecido com um audioguia de museu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<h1 id="t-title"></h1>
+<p class="sub" id="t-sub"></p>
+<div class="row">
+ <fieldset><legend id="t-lang"></legend><button data-lang="pt" aria-pressed="true">Português</button> <button data-lang="en" aria-pressed="false">English</button></fieldset>
+ <fieldset><legend id="t-speed"></legend><button data-sp="0.75" aria-pressed="false">0.75x</button> <button data-sp="1" aria-pressed="true">1.0x</button> <button data-sp="1.25" aria-pressed="false">1.25x</button></fieldset>
+ <fieldset><legend id="t-mode"></legend><button data-md="orig" aria-pressed="true" id="b-orig"></button> <button data-md="simp" aria-pressed="false" id="b-simp"></button></fieldset>
+</div>
+<fieldset><legend id="t-els"></legend><div class="row" id="els"></div></fieldset>
+<div id="stage"><button id="exit" class="go"></button></div>
+<div class="row">
+ <button class="go" id="vr-phone"></button>
+ <button class="go" id="vr-xr" hidden></button>
+</div>
+<p id="msg" role="status" aria-live="polite"></p>
+<div id="info" aria-live="polite"></div>
+<p class="hint" id="t-hint"></p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
